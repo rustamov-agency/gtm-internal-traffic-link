@@ -1,0 +1,5 @@
+homepage: "https://rustamovagency.com"
+documentation: "https://github.com/rustamov-agency/gtm-internal-traffic-link#readme"
+versions:
+  - sha: REPLACE_WITH_COMMIT_SHA_OF_TEMPLATE_TPL
+    changeNotes: Initial release.
